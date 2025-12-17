@@ -9,7 +9,7 @@ const Home = () => {
   return (
     <div>
       <Header/>
-      <ExploreMenu catgory={category} setCategory={setCategory}/>
+      <ExploreMenu category={category} setCategory={setCategory}/>
     </div>
   )
 }

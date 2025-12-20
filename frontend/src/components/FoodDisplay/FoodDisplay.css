@@ -1,0 +1,21 @@
+.FoodDisplay{
+    margin-top: 30px;
+
+}
+
+.FoodDisplay h2{
+    font-size: max(2vw,24px);
+    font-weight: 600;
+}
+
+.food-display-list{
+    display: grid; /*Turns the element into a grid container. */
+    grid-template-columns: repeat(auto-fill,minmax(240px,1fr));
+                /* Create as many columns as possible
+                Each column:
+                Minimum width: 240px
+                Maximum width: 1fr (take equal remaining space) */
+    margin-top: 30px;
+    gap: 30px;
+    row-gap: 50px;
+}

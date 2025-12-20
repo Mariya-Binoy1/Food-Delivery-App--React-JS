@@ -20,3 +20,5 @@ removed strict mode from the main.jsx and imported browser router and wrapped <A
 then import route and routes and also home,cart,placeorder in app.jsx and add the routes for home,cart and placeorder
 import header into home
 import menulist from assets folder to exploremenu.jsx file
+the details of the storecontext.jsx file is given in itself
+then add the storecontextprovider in main.jsx

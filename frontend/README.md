@@ -40,3 +40,28 @@ import header into home
 import menulist from assets folder to exploremenu.jsx file
 the details of the storecontext.jsx file is given in itself
 then add the storecontextprovider in main.jsx
+
+while doing backend ,create a folder named backend like that of frontend
+then use that folder in terminal and use the command npm init to add a .json file to it (use "main":server.js)
+then create a server.js file in that folder and install the dependencies using npm install express mongoose jsonwebtoken bcrypt corsdotenv body-parser multer stripe validator nodemon
+
+express:
+mongoose:connect with database
+jsonwebtoken:authentication system
+bycrypt:encrypt user data and store it in the database
+cors:give permission for frontend to connect with backend
+dotenv:use environment variable in our project
+body-parse:parse data from user
+multer:create image storage system
+stripe:payment gateway
+validator:check validity of password and emailid
+nodemon:restart the server when the project is restarted
+
+use npm run server to run the backend file
+create config folder to store configuration files
+create models folder to store models of database
+create middleware folder to store the middlewares
+create controllers folder to store logic for baackend
+create routes folder and uploads folder for image
+we create a basic express server of module type feature,so update type = module in the package.json file
+we use thunder client extension to check the working of the api
